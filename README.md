@@ -123,17 +123,12 @@ Developing this application helped me understand how frontend design, backend pr
 It also provided practical experience in developing application modules, connecting databases, integrating services and solving technical problems.
 ## Project Screenshots
 
-### Home Page
-![Home Page](Pic/home.png)
-
-### Categories
-![Categories](Pic/categories.jpeg)
-
-### Customer Account Details
-![Customer Account Details](Pic/CustomerAccountDetails.jpeg)
-
-### Shopping Cart
-![Shopping Cart](Pic/cart.jpeg)
+![Home](TEMPLATE/Pic/home.png)
+![Products](TEMPLATE/Pic/products.jpeg)
+![Categories](TEMPLATE/Pic/categories.jpeg)
+![Cart](TEMPLATE/Pic/cart.jpeg)
+![Order Summary](TEMPLATE/Pic/ordersummary.jpeg)
+![Customer Details](TEMPLATE/Pic/CustomerAccountDetails.jpeg)
 
 ### Order Summary
 ![Order Summary](Pic/ordersummary.jpeg)
