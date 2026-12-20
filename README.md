@@ -121,3 +121,19 @@ Violet Online Shop has been an important project in my web development journey.
 Developing this application helped me understand how frontend design, backend programming, database management and service integration work together to create an e-commerce application.
 
 It also provided practical experience in developing application modules, connecting databases, integrating services and solving technical problems.
+## Project Screenshots
+
+### Home Page
+![Home Page](Pic/home.png)
+
+### Categories
+![Categories](Pic/categories.jpeg)
+
+### Customer Account Details
+![Customer Account Details](Pic/CustomerAccountDetails.jpeg)
+
+### Shopping Cart
+![Shopping Cart](Pic/cart.jpeg)
+
+### Order Summary
+![Order Summary](Pic/ordersummary.jpeg)
