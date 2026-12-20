@@ -130,5 +130,4 @@ It also provided practical experience in developing application modules, connect
 ![Order Summary](TEMPLATE/Pic/ordersummary.jpeg)
 ![Customer Details](TEMPLATE/Pic/CustomerAccountDetails.jpeg)
 
-### Order Summary
-![Order Summary](Pic/ordersummary.jpeg)
+
